@@ -1,1 +1,1 @@
-Take the boring out of scoring. 
+Taking the boring out of scoring. 
