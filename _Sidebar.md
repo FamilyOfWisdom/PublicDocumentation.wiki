@@ -5,3 +5,5 @@
 [Development Trajectory](https://github.com/FamilyOfWisdom/PublicDocumentation/wiki/Development-Trajectory)
 
 [Websites](https://github.com/FamilyOfWisdom/PublicDocumentation/wiki/Websites)
+
+[Help!](https://github.com/FamilyOfWisdom/PublicDocumentation/wiki/Help!)
